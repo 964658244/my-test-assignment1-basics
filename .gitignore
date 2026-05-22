@@ -1,0 +1,68 @@
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.cache/
+.hypothesis/
+
+# Build / packaging artifacts
+build/
+dist/
+*.egg-info/
+.eggs/
+*.egg
+wheels/
+*.whl
+MANIFEST
+
+# Virtual environments and local env files
+.venv/
+venv/
+env/
+ENV/
+.env
+.env.*
+!.env.example
+
+# Logs and local experiment tracker outputs
+*.log
+swanlog/
+wandb/
+runs/
+.swanlab/
+
+# Training data, token caches, and generated arrays
+data/
+*.tokens.bin
+*.npy
+*.npz
+*.memmap
+
+# Model checkpoints and experiment outputs
+checkpoints/
+checkpoints_low_resource/
+checkpoints_ablation/
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+
+# Notebook checkpoints
+.ipynb_checkpoints/
+
+# IDE / OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Generated archives/submissions
+*.zip
+*.tar
+*.tar.gz
+
+# bpe ids
+bpe_work/
